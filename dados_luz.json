@@ -32,8 +32,8 @@
       "nome": "Iphone 13 pro",
       "local": "Sede",
       "sala": "Marketing",
-      "status": "Em evento",
-      "evento": "Evento tal"
+      "status": "No local",
+      "evento": ""
     },
     {
       "nome": "Iphone 13 pro max",
@@ -88,7 +88,10 @@
     "09/11/2026 | Domingos | SAÍDA: Iphone 13 pro de Sede > Marketing para Evento tal",
     "10/11/2026 | Domingos | Cadastrou consumível Crachás: 2000",
     "10/11/2026 | Domingos | Crachás (Estoque): -200, saldo 1800",
-    "10/11/2026 | Domingos | Crachás (Estoque): -1700, saldo 100"
+    "10/11/2026 | Domingos | Crachás (Estoque): -1700, saldo 100",
+    "12/11/2026 | Dom | VOLTA: Iphone 13 pro do evento Evento tal para Sede > Marketing",
+    "12/11/2026 | Dom | SAÍDA: Iphone 13 pro de Sede > Marketing para Penedo",
+    "12/11/2026 | Dom | VOLTA: Iphone 13 pro do evento Penedo para Sede > Marketing"
   ],
   "locais": {
     "Sede": [

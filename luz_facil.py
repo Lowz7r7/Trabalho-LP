@@ -331,7 +331,7 @@ def botao_registro():
     messagebox.showwarning("Bloqueado", "3 tentativas erradas.")
 
 
-# ----------------------------------------------------- MONTAR A JANELA
+#  MONTAR A JANELA
 carregar()
 root = tk.Tk()
 root.title("Luz Treinamentos — Controle de Itens")
