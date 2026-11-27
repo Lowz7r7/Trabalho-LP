@@ -1,7 +1,40 @@
 {
-  "itens": [],
-  "consumiveis": [],
-  "registro": [],
+  "itens": [
+    {
+      "nome": "Mcrofone",
+      "local": "Estoque",
+      "sala": "Prateleiras",
+      "status": "No local",
+      "evento": ""
+    },
+    {
+      "nome": "celular",
+      "local": "Sede",
+      "sala": "Pedagogico",
+      "status": "No local",
+      "evento": ""
+    }
+  ],
+  "consumiveis": [
+    {
+      "nome": "Café",
+      "local": "Sede",
+      "qtd": 11,
+      "minimo": 2
+    }
+  ],
+  "registro": [
+    "26/11/2026 | Dom | Cadastrou Mcrofone em Sede > Sala de Podcast",
+    "26/11/2026 | Dom | SAÍDA: Mcrofone de Sede > Sala de Podcast para Penedo",
+    "26/11/2026 | Dom | VOLTA: Mcrofone do evento Penedo para Sede > Sala de Podcast",
+    "26/11/2026 | Dom | Moveu Mcrofone: Sede > Sala de Podcast para Estoque > Prateleiras",
+    "26/11/2026 | Dom | SAÍDA: Mcrofone de Estoque > Prateleiras para belem",
+    "26/11/2026 | Dom | VOLTA: Mcrofone do evento belem para Estoque > Prateleiras",
+    "26/11/2026 | Dom | Cadastrou celular em Sede > Pedagogico",
+    "26/11/2026 | Dom | Cadastrou consumível Café: 5",
+    "26/11/2026 | Dom | Café (Sede): -3, saldo 2",
+    "26/11/2026 | Dom | Café (Sede): +9, saldo 11"
+  ],
   "locais": {
     "Sede": [
       "Sala de Podcast",
@@ -9,7 +42,8 @@
       "Marketing",
       "Diretoria",
       "Administrativo",
-      "Lounge"
+      "Lounge",
+      "Pedagogico"
     ],
     "Estoque": [
       "Prateleiras",
